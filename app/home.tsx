@@ -197,6 +197,7 @@ export default function Home() {
           <a href="#community" onClick={() => setMenuOpen(false)}>Community</a>
           <a href="#moments" onClick={() => setMenuOpen(false)}>What we do</a>
           <a href="/onam/" onClick={() => setMenuOpen(false)}>Onam 1.0</a>
+          <a href="/new-year/" onClick={() => setMenuOpen(false)}>New Year 2027</a>
           <a href="/blog/" onClick={() => setMenuOpen(false)}>News</a>
           <a href="#faq" onClick={() => setMenuOpen(false)}>Questions</a>
           <a className="nav-cta" href={JOIN_FORM_URL}>Join WMSC <span aria-hidden="true">↗</span></a>
@@ -216,6 +217,14 @@ export default function Home() {
           <p><strong>Onam 1.0</strong><span>Kerala’s grand celebration is coming to Whitefield.</span></p>
         </div>
         <a href="/onam/">Explore Onam details <ArrowRight size={18} weight="bold" /></a>
+      </aside>
+
+      <aside className="onam-launch-banner" aria-label="New Year get-together">
+        <div className="onam-launch-copy">
+          <span className="onam-launch-badge">Jan 9</span>
+          <p><strong>New Year Get-Together</strong><span>A family day at Ankit Vista Resort.</span></p>
+        </div>
+        <a href="/new-year/">See event details <ArrowRight size={18} weight="bold" /></a>
       </aside>
 
       <section className="hero" id="motion" aria-label="Kerala culture in motion">
@@ -413,7 +422,7 @@ export default function Home() {
         <div className="footer-main">
           <div className="footer-brand"><img src="/logo.svg" alt="WMSC emblem" /><div><strong>WMSC</strong><p>Whitefield Malayali<br />Social Club</p></div></div>
           <p>Kerala in our hearts.<br />Whitefield at our doorstep.</p>
-          <div className="footer-links"><a href="#about">Our story</a><a href="#community">Community</a><a href="#moments">What we do</a><a href="/onam/">Onam 1.0</a><a href="/blog/">News</a><a className="footer-join" href={JOIN_FORM_URL}>Join us</a></div>
+          <div className="footer-links"><a href="#about">Our story</a><a href="#community">Community</a><a href="#moments">What we do</a><a href="/onam/">Onam 1.0</a><a href="/new-year/">New Year 2027</a><a href="/blog/">News</a><a className="footer-join" href={JOIN_FORM_URL}>Join us</a></div>
           <div className="footer-social">
             <p>Follow the community</p>
             <div>
