@@ -8,7 +8,6 @@ const navigation = [
   { href: "/#about", label: "Our story" },
   { href: "/#community", label: "Community" },
   { href: "/#moments", label: "What we do" },
-  { href: "/onam/", label: "Onam 1.0" },
   { href: "/blog/", label: "News" },
   { href: "/#faq", label: "Questions" },
 ];

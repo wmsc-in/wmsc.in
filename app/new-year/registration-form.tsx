@@ -53,9 +53,9 @@ export default function RegistrationForm() {
       <div><span>Package total</span><strong>₹{total.toLocaleString("en-IN")}</strong></div>
       <div><span>50% advance to pay</span><strong>₹{advance.toLocaleString("en-IN")}</strong></div>
     </div>
-    <p className={styles.paymentInstructions}>Pay the advance to WMSC via UPI, then enter the UPI transaction reference below and attach a clear payment screenshot.</p>
+    <p className={styles.paymentInstructions}>Pay the advance to WMSC via UPI, then attach a clear payment screenshot. You can optionally enter the UPI transaction reference below.</p>
     <div className={styles.formGrid}>
-      <label>UPI transaction reference / ID *<input name="paymentTransactionNumber" required maxLength={100} /></label>
+      <label>UPI transaction reference / ID (optional)<input name="paymentTransactionNumber" maxLength={100} /></label>
       <label>Payment screenshot *<input name="paymentScreenshot" type="file" accept="image/*" required onChange={(event) => {
         const file = event.currentTarget.files?.[0];
         if (file && file.size > 5 * 1024 * 1024) {

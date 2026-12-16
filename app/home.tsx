@@ -196,7 +196,6 @@ export default function Home() {
           <a href="#about" onClick={() => setMenuOpen(false)}>Our story</a>
           <a href="#community" onClick={() => setMenuOpen(false)}>Community</a>
           <a href="#moments" onClick={() => setMenuOpen(false)}>What we do</a>
-          <a href="/onam/" onClick={() => setMenuOpen(false)}>Onam 1.0</a>
           <a href="/new-year/" onClick={() => setMenuOpen(false)}>New Year 2027</a>
           <a href="/blog/" onClick={() => setMenuOpen(false)}>News</a>
           <a href="#faq" onClick={() => setMenuOpen(false)}>Questions</a>
