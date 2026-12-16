@@ -210,7 +210,7 @@ export default function Home() {
         ><span /><span /></button>
       </nav>
 
-      <aside className="onam-launch-banner" aria-label="Onam 1.0 featured celebration">
+      <aside className="onam-launch-banner onam-launch-banner--onam" aria-label="Onam 1.0 featured celebration">
         <div className="onam-launch-copy">
           <span className="onam-launch-badge">Featured</span>
           <p><strong>Onam 1.0</strong><span>Kerala’s grand celebration is coming to Whitefield.</span></p>
