@@ -1,6 +1,7 @@
 import styles from "./new-year.module.css";
 import Image from "next/image";
 import RegistrationForm from "./registration-form";
+import PaymentQr from "./payment-qr";
 
 const agenda = [
   ["10:30 am", "Resort check-in"],
@@ -68,12 +69,7 @@ export default function NewYearPage() {
           <h2 id="registration-title">Register your family</h2>
           <p>Complete the details below and submit your 50% advance payment information. Registrations are confirmed by the WMSC organising team after payment verification.</p>
         </div>
-        <figure className={styles.paymentQr}>
-          <a href="upi://pay?pa=mithunmohans-1@okicici&amp;pn=Mithun%20Mohan&amp;cu=INR" aria-label="Open UPI app to pay Mithun Mohan">
-            <Image src="/wmsc-new-year-gpay-qr.jpg" alt="UPI payment QR code for New Year registration" width={740} height={1028} unoptimized />
-          </a>
-          <figcaption>Click to pay with any UPI app</figcaption>
-        </figure>
+        <PaymentQr />
         <RegistrationForm />
       </section>
       <footer className={styles.footer}><span>WMSC</span><p>Kerala in our hearts, Whitefield at our doorstep.</p><a href="/">Whitefield Malayali Social Club</a></footer>
