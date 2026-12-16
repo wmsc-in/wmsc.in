@@ -34,7 +34,7 @@ export default function NewYearPage() {
           <div className={styles.eventFacts}><span>✦ &nbsp;09 January 2027</span><span>⌖ &nbsp;Nelamangala</span></div>
           <a className={styles.cta} href="#booking">See event charges <span>↓</span></a>
         </div>
-        <figure className={styles.poster}><Image src="/wmsc-new-year-2027-poster.jpeg" alt="WMSC Christmas and New Year Celebrations 2027 poster" width={1170} height={1280} priority /><figcaption>Celebrate the season with WMSC</figcaption></figure>
+        <figure className={styles.poster}><Image src="/wmsc-new-year-2027-poster.jpeg" alt="WMSC Christmas and New Year Celebrations 2027 poster" width={1170} height={1280} priority unoptimized /><figcaption>Celebrate the season with WMSC</figcaption></figure>
       </section>
 
       <section className={styles.venue} aria-label="Event venue">
