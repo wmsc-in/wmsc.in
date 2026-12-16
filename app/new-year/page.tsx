@@ -1,6 +1,7 @@
 import styles from "./new-year.module.css";
 import Image from "next/image";
 import Link from "next/link";
+import RegistrationForm from "./registration-form";
 
 const agenda = [
   ["10:30 am", "Resort check-in"],
@@ -30,7 +31,7 @@ export default function NewYearPage() {
         <div className={styles.heroCopy}>
           <p className={styles.eyebrow}>The wait is over!</p>
           <h1 id="event-title">Christmas &amp;<br /><em>New Year</em><span>Celebrations 2027</span></h1>
-          <p className={styles.intro}>Together we celebrate, together we create memories. Join the WMSC family for a joyful day at Ankit Vista Green Village Resort.</p>
+          <p className={styles.intro}>Together we celebrate, together we create memories. Join the WMSC family for a joyful day at Ankit Vista Green Village Resort, with buffet lunch, dinner, breakfast and evening hi-tea included.</p>
           <div className={styles.eventFacts}><span>✦ &nbsp;09 January 2027</span><span>⌖ &nbsp;Nelamangala</span></div>
           <a className={styles.cta} href="#booking">See event charges <span>↓</span></a>
         </div>
@@ -61,6 +62,14 @@ export default function NewYearPage() {
           <div className={styles.payment}><span className={styles.gpay}>G Pay</span><div><small>Pay with Google Pay</small><a href="tel:+918848905297">+91 88489 05297</a></div></div>
           <p className={styles.contact}>For booking help, please connect with the WMSC team.</p>
         </aside>
+      </section>
+      <section className={styles.registration} aria-labelledby="registration-title">
+        <div className={styles.registrationHeading}>
+          <p className={styles.eyebrow}>Registration is open · Limited booking</p>
+          <h2 id="registration-title">Register your family</h2>
+          <p>Complete the details below and submit your 50% advance payment information. Registrations are confirmed by the WMSC organising team after payment verification.</p>
+        </div>
+        <RegistrationForm />
       </section>
       <footer className={styles.footer}><span>WMSC</span><p>Kerala in our hearts, Whitefield at our doorstep.</p><Link href="/">Whitefield Malayali Social Club</Link></footer>
     </main>

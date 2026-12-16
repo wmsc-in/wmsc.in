@@ -17,8 +17,8 @@
       "_record-BdkTR7AP.js"
     ]
   },
-  "_app-rsc-cache-busting-DtRQIxZK.js": {
-    "file": "_next/static/chunks/app-rsc-cache-busting-DtRQIxZK.js",
+  "_app-rsc-cache-busting-CGkFNbi-.js": {
+    "file": "_next/static/chunks/app-rsc-cache-busting-CGkFNbi-.js",
     "name": "app-rsc-cache-busting",
     "imports": [
       "_rolldown-runtime-R9bKdBD2.js",
@@ -70,8 +70,8 @@
     "file": "_next/static/chunks/protocol-headers-URL33uU5.js",
     "name": "protocol-headers"
   },
-  "_query-C71H1A5h.js": {
-    "file": "_next/static/chunks/query-C71H1A5h.js",
+  "_query-A8ra865l.js": {
+    "file": "_next/static/chunks/query-A8ra865l.js",
     "name": "query"
   },
   "_record-BdkTR7AP.js": {
@@ -124,8 +124,21 @@
       "_framework-DnsiIshy.js"
     ]
   },
+  "app/new-year/registration-form.tsx": {
+    "file": "_next/static/chunks/registration-form-BGC4T3WZ.js",
+    "name": "registration-form",
+    "src": "app/new-year/registration-form.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-R9bKdBD2.js",
+      "_framework-DnsiIshy.js"
+    ],
+    "css": [
+      "_next/static/css/registration-form.Ctjm62Fu.css"
+    ]
+  },
   "app/onam/page.tsx": {
-    "file": "_next/static/chunks/page-ClQaRjHv.js",
+    "file": "_next/static/chunks/page-CpbRe1oo.js",
     "name": "page",
     "src": "app/onam/page.tsx",
     "isDynamicEntry": true,
@@ -140,7 +153,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/image.js": {
-    "file": "_next/static/chunks/image-BLETObHx.js",
+    "file": "_next/static/chunks/image-Ccuy-Oh1.js",
     "name": "image",
     "src": "node_modules/vinext/dist/shims/image.js",
     "isDynamicEntry": true,
@@ -151,18 +164,18 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js": {
-    "file": "_next/static/chunks/hybrid-client-route-owner-BIqKkdL-.js",
+    "file": "_next/static/chunks/hybrid-client-route-owner-C1UuD5Y3.js",
     "name": "hybrid-client-route-owner",
     "src": "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
     "isDynamicEntry": true,
     "imports": [
       "virtual:vinext-app-browser-entry",
       "_protocol-headers-URL33uU5.js",
-      "_query-C71H1A5h.js"
+      "_query-A8ra865l.js"
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-mgqLRGMJ.js",
+    "file": "_next/static/chunks/layout-segment-context-CYRk3qhx.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -174,7 +187,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/link.js": {
-    "file": "_next/static/chunks/link-BotHQOSl.js",
+    "file": "_next/static/chunks/link-iwseVluU.js",
     "name": "link",
     "src": "node_modules/vinext/dist/shims/link.js",
     "isDynamicEntry": true,
@@ -184,20 +197,20 @@
       "_framework-DnsiIshy.js",
       "_deployment-id-DFhHa9wO.js",
       "_protocol-headers-URL33uU5.js",
-      "_query-C71H1A5h.js",
+      "_query-A8ra865l.js",
       "_record-BdkTR7AP.js"
     ],
     "dynamicImports": [
       "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
       "virtual:vinext-app-browser-entry",
       "_app-elements-BQRHUKW8.js",
-      "_app-rsc-cache-busting-DtRQIxZK.js",
+      "_app-rsc-cache-busting-CGkFNbi-.js",
       "_app-rsc-render-mode-DPLEIRbv.js",
       "_headers-Dyg6ASkZ.js"
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-CnUeT1js.js",
+    "file": "_next/static/chunks/index-BHBSQYXV.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -205,7 +218,7 @@
       "_rolldown-runtime-R9bKdBD2.js",
       "_framework-DnsiIshy.js",
       "_app-elements-BQRHUKW8.js",
-      "_app-rsc-cache-busting-DtRQIxZK.js",
+      "_app-rsc-cache-busting-CGkFNbi-.js",
       "_headers-Dyg6ASkZ.js",
       "_navigation-errors-CnbDs8vZ.js",
       "_hash-D0ldriCF.js",
@@ -214,6 +227,7 @@
     "dynamicImports": [
       "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
       "virtual:vinext-app-browser-entry",
+      "app/new-year/registration-form.tsx",
       "node_modules/vinext/dist/shims/layout-segment-context.js",
       "app/onam/page.tsx",
       "app/home.tsx",

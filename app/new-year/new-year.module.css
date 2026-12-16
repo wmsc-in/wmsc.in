@@ -17,3 +17,25 @@
 .payment { display:flex; align-items:center; gap:13px; padding:15px; border-radius:10px; background:#edf7ef; }.gpay { display:grid; place-items:center; width:46px; height:46px; flex:none; border-radius:50%; background:white; color:#4285f4; font-size:13px; font-weight:900; box-shadow:0 1px 6px #193c2420; }.payment small { display:block; margin-bottom:5px; color:#718374; font-size:11px; }.payment a { color:var(--pine); text-decoration:none; font-size:17px; font-weight:900; }.contact { margin:17px 0 0; color:#708276; font-size:12px; line-height:1.5; }
 .footer { margin-top:70px; padding:28px; border-top:1px solid #dae4d6; color:#718374; text-align:center; }.footer span { color:var(--pine); font-weight:900; letter-spacing:.16em; }.footer p { margin:8px 0; font-family:Georgia,serif; font-style:italic; }.footer a { color:#829186; font-size:11px; text-decoration:none; }
 @media(max-width:760px) { .header { padding:15px 18px; }.brand img { width:40px; height:40px; }.back span { display:none; }.hero { padding:32px 20px 46px; grid-template-columns:1fr; gap:32px; }.heroCopy { padding:0; }.hero h1 { font-size:clamp(48px,13vw,76px); }.intro { font-size:15px; }.poster { width:min(100%,440px); margin:auto; }.venue { justify-content:flex-start; padding:20px; }.venueStar { margin-left:auto; }.content { grid-template-columns:1fr; gap:45px; padding:56px 20px 30px; }.card { padding:27px 22px; }.agenda li { grid-template-columns:125px 1fr; gap:10px; font-size:13px; }.footer { margin-top:45px; } }
+.registration { max-width:1040px; margin:75px auto 0; padding:0 30px; }
+.registrationHeading { max-width:680px; margin:0 auto 30px; text-align:center; }
+.registrationHeading h2 { margin:0 0 14px; color:var(--pine); font:700 clamp(36px,5vw,52px)/1.04 Georgia,serif; letter-spacing:-.04em; }
+.registrationHeading > p:last-child { margin:0; color:#5d7464; line-height:1.7; }
+.form { padding:34px; border:1px solid #dbe6d6; border-radius:6px 24px 6px 24px; background:#fff; box-shadow:12px 12px 0 #e9f0e4; }
+.formGrid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.formGrid label { display:flex; flex-direction:column; gap:8px; color:#264934; font-size:13px; font-weight:800; }
+.form input:not([type="checkbox"]):not([type="file"]) { width:100%; min-height:46px; padding:10px 12px; border:1px solid #cbd9ca; border-radius:7px; background:#fff; color:#173c2b; font:400 15px Arial,sans-serif; }
+.form input:focus { outline:2px solid #13844866; outline-offset:1px; }
+.form input[type="file"] { padding:10px; border:1px dashed #a9bda9; border-radius:7px; color:#536b59; font:400 13px Arial,sans-serif; }
+.formGrid small { color:#718374; font-size:11px; font-weight:400; }
+.advance { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:25px 0 14px; padding:17px; border-radius:10px; background:#edf7ef; }
+.advance div { display:flex; justify-content:space-between; gap:12px; align-items:center; color:#476452; font-size:14px; }
+.advance strong { color:var(--pine); font-size:19px; white-space:nowrap; }
+.advance div:last-child strong { color:var(--red); }
+.paymentInstructions { margin:18px 0; color:#5d7464; font-size:14px; line-height:1.6; }
+.consent { display:flex; align-items:flex-start; gap:10px; margin:23px 0; color:#476452; font-size:13px; line-height:1.6; }
+.consent input { flex:none; width:17px; height:17px; margin-top:1px; accent-color:var(--pine); }
+.submit { min-height:49px; padding:13px 22px; border:0; border-radius:5px 18px 5px 18px; background:var(--pine); color:white; font-size:14px; font-weight:800; cursor:pointer; box-shadow:4px 4px 0 var(--gold); }
+.submit:disabled { cursor:wait; opacity:.7; }
+.formStatus { min-height:1.4em; margin:16px 0 0; color:var(--pine); font-size:14px; line-height:1.5; }
+@media(max-width:760px) { .registration { margin-top:55px; padding:0 20px; }.form { padding:25px 20px; }.formGrid { grid-template-columns:1fr; gap:17px; }.advance { grid-template-columns:1fr; } }
