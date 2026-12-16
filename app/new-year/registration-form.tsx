@@ -10,6 +10,7 @@ export default function RegistrationForm() {
   const [kids, setKids] = useState(0);
   const [status, setStatus] = useState("");
   const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
   const total = useMemo(() => adults * 3200 + kids * 1600, [adults, kids]);
   const advance = Math.ceil(total / 2);
 
@@ -32,13 +33,18 @@ export default function RegistrationForm() {
       form.reset();
       setAdults(1);
       setKids(0);
-      setStatus(result?.message || "Thank you! Your registration was submitted. The WMSC team will confirm it after verifying your advance payment.");
+      setSubmitted(true);
     } catch (error) {
       setStatus(error instanceof Error ? error.message : "We couldn't submit your registration. Please try again.");
     } finally {
       setSubmitting(false);
     }
   }
+
+  if (submitted) return <div className={styles.formSuccess} role="status" aria-live="polite">
+    <h3>Thank you for registering!</h3>
+    <p>Your registration has been submitted. The WMSC team will confirm it after verifying your advance payment.</p>
+  </div>;
 
   return <form className={styles.form} onSubmit={handleSubmit}>
     <div className={styles.formGrid}>
