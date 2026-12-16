@@ -22,10 +22,13 @@
 .registrationHeading h2 { margin:0 0 14px; color:var(--pine); font:700 clamp(36px,5vw,52px)/1.04 Georgia,serif; letter-spacing:-.04em; }
 .registrationHeading > p:last-child { margin:0; color:#5d7464; line-height:1.7; }
 .paymentQr { width:min(100%,320px); margin:0 auto 30px; padding:12px; border:1px solid #dbe6d6; border-radius:14px; background:#fff; box-shadow:0 8px 24px #164e3212; text-align:center; }
-.paymentQrAction { display:block; width:100%; padding:0; border:0; background:transparent; color:inherit; text-align:center; cursor:pointer; }
 .paymentQr img { display:block; width:100%; height:auto; border-radius:8px; }
-.paymentQrCaption { display:block; margin-top:10px; color:#476452; font-size:13px; font-weight:700; }
-.paymentToast { margin:9px 0 0; color:var(--pine); font-size:12px; font-weight:700; }
+.paymentQrActions { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; }
+.copyControl { display:flex; min-width:0; flex-direction:column; align-items:stretch; }
+.paymentCopyButton { min-height:42px; padding:9px 8px; border:0; border-radius:8px; background:var(--pine); color:#fff; font-size:12px; font-weight:800; line-height:1.25; cursor:pointer; box-shadow:0 3px 0 #043d25; }
+.paymentCopyButton:hover { background:var(--leaf); }
+.paymentCopyButton:focus-visible, .payment button:focus-visible { outline:3px solid var(--gold); outline-offset:2px; }
+.paymentToast { min-height:1.2em; margin:5px 0 0; color:var(--pine); font-size:10px; font-weight:700; text-align:center; }
 .form { padding:34px; border:1px solid #dbe6d6; border-radius:6px 24px 6px 24px; background:#fff; box-shadow:12px 12px 0 #e9f0e4; }
 .formGrid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
 .formGrid label { display:flex; flex-direction:column; gap:8px; color:#264934; font-size:13px; font-weight:800; }

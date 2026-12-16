@@ -8,9 +8,13 @@ const UPI_ID = "mithunmohans-1@okicici";
 export default function CopyUpiButton({
   children,
   className,
+  value = UPI_ID,
+  label = "UPI ID",
 }: {
   children: ReactNode;
   className?: string;
+  value?: string;
+  label?: string;
 }) {
   const [toast, setToast] = useState("");
 
@@ -19,10 +23,10 @@ export default function CopyUpiButton({
     window.setTimeout(() => setToast(""), 4000);
   }
 
-  function copyUpiId() {
+  function copyValue() {
     const fallbackCopy = () => {
       const field = document.createElement("textarea");
-      field.value = UPI_ID;
+      field.value = value;
       field.setAttribute("readonly", "");
       field.style.position = "fixed";
       field.style.opacity = "0";
@@ -30,22 +34,22 @@ export default function CopyUpiButton({
       field.select();
       const copied = document.execCommand("copy");
       field.remove();
-      showMessage(copied ? "UPI ID has been copied." : `Copy this UPI ID: ${UPI_ID}`);
+      showMessage(copied ? `${label} has been copied.` : `Copy this ${label}: ${value}`);
     };
 
     if (navigator.clipboard?.writeText) {
-      void navigator.clipboard.writeText(UPI_ID)
-        .then(() => showMessage("UPI ID has been copied."))
+      void navigator.clipboard.writeText(value)
+        .then(() => showMessage(`${label} has been copied.`))
         .catch(fallbackCopy);
     } else {
       fallbackCopy();
     }
   }
 
-  return <>
-    <button type="button" className={className} onClick={copyUpiId} aria-label={`Copy UPI ID ${UPI_ID}`}>
+  return <span className={styles.copyControl}>
+    <button type="button" className={className} onClick={copyValue} aria-label={`Copy ${label}`}>
       {children}
     </button>
     <span className={styles.paymentToast} role="status" aria-live="polite">{toast}</span>
-  </>;
+  </span>;
 }
