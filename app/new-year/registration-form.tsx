@@ -32,7 +32,7 @@ export default function RegistrationForm() {
       form.reset();
       setAdults(1);
       setKids(0);
-      setStatus("Thank you! Your registration was submitted. The WMSC team will confirm it after verifying your advance payment.");
+      setStatus(result?.message || "Thank you! Your registration was submitted. The WMSC team will confirm it after verifying your advance payment.");
     } catch (error) {
       setStatus(error instanceof Error ? error.message : "We couldn't submit your registration. Please try again.");
     } finally {
