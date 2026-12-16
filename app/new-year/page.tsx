@@ -1,4 +1,6 @@
 import styles from "./new-year.module.css";
+import Image from "next/image";
+import Link from "next/link";
 
 const agenda = [
   ["10:30 am", "Resort check-in"],
@@ -12,44 +14,55 @@ const agenda = [
 ];
 
 export const metadata = {
-  title: "New Year Get-Together 2027 | WMSC",
-  description: "Celebrate the New Year with WMSC families at Ankit Vista Resort on January 9, 2027.",
+  title: "Christmas & New Year Celebrations 2027 | WMSC",
+  description: "Celebrate Christmas and the New Year with WMSC at Ankit Vista Green Village Resort on January 9, 2027.",
 };
 
 export default function NewYearPage() {
   return (
     <main className={styles.page}>
       <header className={styles.header}>
-        <a href="/" className={styles.brand}>WMSC <span>Whitefield Malayali Social Club</span></a>
-        <a href="/">← Back to WMSC</a>
+        <Link href="/" className={styles.brand}><Image src="/logo.svg" alt="" width={48} height={48} /> <span>WMSC<small>Whitefield Malayali Social Club</small></span></Link>
+        <Link className={styles.back} href="/">← <span>Back to WMSC</span></Link>
       </header>
-      <section className={styles.hero}>
-        <p className={styles.eyebrow}>A celebration for the whole family</p>
-        <h1>Welcome the New Year, <em>together.</em></h1>
-        <p className={styles.intro}>Join your WMSC friends and family for a full day of games, good food, culture and celebration at Ankit Vista Resort.</p>
-        <div className={styles.details}><span>JANUARY 9, 2027</span><span>ANKIT VISTA RESORT</span></div>
-      </section>
-      <section className={styles.content}>
-        <div>
-          <p className={styles.eyebrow}>The day at a glance</p>
-          <h2>Easy moments.<br />Great company.</h2>
-          <ol className={styles.agenda}>
-            {agenda.map(([time, activity]) => <li key={time}><time>{time}</time><span>{activity}</span></li>)}
-          </ol>
+
+      <section className={styles.hero} aria-labelledby="event-title">
+        <div className={styles.heroCopy}>
+          <p className={styles.eyebrow}>The wait is over!</p>
+          <h1 id="event-title">Christmas &amp;<br /><em>New Year</em><span>Celebrations 2027</span></h1>
+          <p className={styles.intro}>Together we celebrate, together we create memories. Join the WMSC family for a joyful day at Ankit Vista Green Village Resort.</p>
+          <div className={styles.eventFacts}><span>✦ &nbsp;09 January 2027</span><span>⌖ &nbsp;Nelamangala</span></div>
+          <a className={styles.cta} href="#booking">See event charges <span>↓</span></a>
         </div>
-        <aside className={styles.card}>
-          <p className={styles.eyebrow}>Event charges</p>
+        <figure className={styles.poster}><Image src="/wmsc-new-year-2027-poster.jpeg" alt="WMSC Christmas and New Year Celebrations 2027 poster" width={1170} height={1280} priority /><figcaption>Celebrate the season with WMSC</figcaption></figure>
+      </section>
+
+      <section className={styles.venue} aria-label="Event venue">
+        <span className={styles.venueIcon}>⌖</span><div><p className={styles.eyebrow}>Make a day of it</p><h2>Ankit Vista Green Village Resort</h2><p>Nelamangala · Bengaluru</p></div><span className={styles.venueStar}>✦</span>
+      </section>
+
+      <section className={styles.content}>
+        <div className={styles.program}>
+          <p className={styles.eyebrow}>A full day of festive fun</p>
+          <h2>Good times,<br /><em>all together.</em></h2>
+          <p className={styles.sectionIntro}>Delicious food, music, games, adventures and a night of celebration with friends and family.</p>
+          <ol className={styles.agenda}>{agenda.map(([time, activity]) => <li key={time}><time>{time}</time><span>{activity}</span></li>)}</ol>
+        </div>
+
+        <aside className={styles.card} id="booking">
+          <p className={styles.eyebrow}>Save your place</p>
           <h2>Come as a family</h2>
           <dl>
-            <div><dt>Adults <small>(above 12 years)</small></dt><dd>₹3,100</dd></div>
-            <div><dt>Kids <small>(6–12 years)</small></dt><dd>₹1,600</dd></div>
-            <div><dt>Infants <small>(0–6 years)</small></dt><dd>Free</dd></div>
+            <div><dt>Adults <small>Above 12 years</small></dt><dd>₹3,200</dd></div>
+            <div><dt>Kids <small>6–12 years</small></dt><dd>₹1,600</dd></div>
+            <div><dt>Infants <small>0–6 years</small></dt><dd>Free</dd></div>
           </dl>
           <p className={styles.notice}>Rooms are limited and will be booked on a first come, first payment basis.</p>
-          <p className={styles.contact}>For booking details, please connect with the WMSC team.</p>
+          <div className={styles.payment}><span className={styles.gpay}>G Pay</span><div><small>Pay with Google Pay</small><a href="tel:+918848905297">+91 88489 05297</a></div></div>
+          <p className={styles.contact}>For booking help, please connect with the WMSC team.</p>
         </aside>
       </section>
-      <footer className={styles.footer}>WMSC · Kerala in our hearts, Whitefield at our doorstep.</footer>
+      <footer className={styles.footer}><span>WMSC</span><p>Kerala in our hearts, Whitefield at our doorstep.</p><Link href="/">Whitefield Malayali Social Club</Link></footer>
     </main>
   );
 }
