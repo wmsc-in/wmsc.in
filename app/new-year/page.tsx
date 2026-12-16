@@ -1,6 +1,5 @@
 import styles from "./new-year.module.css";
 import Image from "next/image";
-import Link from "next/link";
 import RegistrationForm from "./registration-form";
 
 const agenda = [
@@ -23,8 +22,8 @@ export default function NewYearPage() {
   return (
     <main className={styles.page}>
       <header className={styles.header}>
-        <Link href="/" className={styles.brand}><Image src="/logo.svg" alt="" width={48} height={48} /> <span>WMSC<small>Whitefield Malayali Social Club</small></span></Link>
-        <Link className={styles.back} href="/">← <span>Back to WMSC</span></Link>
+        <a href="/" className={styles.brand}><Image src="/logo.svg" alt="" width={48} height={48} /> <span>WMSC<small>Whitefield Malayali Social Club</small></span></a>
+        <a className={styles.back} href="/">← <span>Back to WMSC</span></a>
       </header>
 
       <section className={styles.hero} aria-labelledby="event-title">
@@ -77,7 +76,7 @@ export default function NewYearPage() {
         </figure>
         <RegistrationForm />
       </section>
-      <footer className={styles.footer}><span>WMSC</span><p>Kerala in our hearts, Whitefield at our doorstep.</p><Link href="/">Whitefield Malayali Social Club</Link></footer>
+      <footer className={styles.footer}><span>WMSC</span><p>Kerala in our hearts, Whitefield at our doorstep.</p><a href="/">Whitefield Malayali Social Club</a></footer>
     </main>
   );
 }
