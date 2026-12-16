@@ -59,7 +59,7 @@ export default function NewYearPage() {
             <div><dt>Infants <small>0–6 years</small></dt><dd>Free</dd></div>
           </dl>
           <p className={styles.notice}>Rooms are limited and will be booked on a first come, first payment basis.</p>
-          <div className={styles.payment}><span className={styles.gpay}>G Pay</span><div><small>Pay with Google Pay</small><a href="tel:+919744266163">+91 97442 66163</a></div></div>
+          <div className={styles.payment}><span className={styles.gpay}>G Pay</span><div><small>Pay with Google Pay</small><a href="tez://upi/pay?pa=mithunmohans-1@okicici&amp;pn=Mithun%20Mohan&amp;cu=INR">+91 97442 66163</a></div></div>
           <p className={styles.contact}>For booking help, please connect with the WMSC team.</p>
         </aside>
       </section>
