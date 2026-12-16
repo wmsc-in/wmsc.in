@@ -51,9 +51,9 @@ export default function RegistrationForm() {
       <label>Primary contact / family head name *<input name="name" autoComplete="name" required maxLength={150} /></label>
       <label>Email address *<input name="email" type="email" autoComplete="email" required maxLength={254} /></label>
       <label>Mobile number *<input name="mobile" type="tel" autoComplete="tel" required maxLength={40} placeholder="10-digit number" /></label>
-      <label>Total adults *<input type="number" min="1" max="100" required value={adults} onChange={(event) => setAdults(Number(event.target.value))} /></label>
-      <label>Children aged 6–12 *<input type="number" min="0" max="100" required value={kids} onChange={(event) => setKids(Number(event.target.value))} /></label>
-      <label>Children under 6<input name="infants" type="number" min="0" max="100" defaultValue="0" /></label>
+      <label>Total adults *<input type="number" min="1" max="100" required value={adults} onFocus={(event) => event.currentTarget.select()} onChange={(event) => setAdults(Number(event.target.value))} /></label>
+      <label>Children aged 6–12 *<input type="number" min="0" max="100" required value={kids} onFocus={(event) => event.currentTarget.select()} onChange={(event) => setKids(Number(event.target.value))} /></label>
+      <label>Children under 6<input name="infants" type="number" min="0" max="100" defaultValue="0" onFocus={(event) => event.currentTarget.select()} /></label>
     </div>
     <div className={styles.advance}>
       <div><span>Package total</span><strong>₹{total.toLocaleString("en-IN")}</strong></div>
@@ -73,5 +73,6 @@ export default function RegistrationForm() {
     <label className={styles.consent}><input type="checkbox" name="confirmation" required /> I confirm these details are correct and understand registration is subject to advance payment verification and confirmation by the WMSC organising team. *</label>
     <button className={styles.submit} type="submit" disabled={submitting}>{submitting ? "Submitting…" : "Submit registration"}</button>
     <p className={styles.formStatus} role="status" aria-live="polite">{status}</p>
+    <p className={styles.paymentNotice}>Advance payments are non-refundable because they are paid to the resort. You can transfer your booking if you find a suitable replacement person.</p>
   </form>;
 }

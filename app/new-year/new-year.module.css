@@ -41,6 +41,7 @@
 .submit { min-height:49px; padding:13px 22px; border:0; border-radius:5px 18px 5px 18px; background:var(--pine); color:white; font-size:14px; font-weight:800; cursor:pointer; box-shadow:4px 4px 0 var(--gold); }
 .submit:disabled { cursor:wait; opacity:.7; }
 .formStatus { min-height:1.4em; margin:16px 0 0; color:var(--pine); font-size:14px; line-height:1.5; }
+.paymentNotice { margin:22px 0 0; padding:14px 16px; border-left:4px solid var(--gold); border-radius:4px; background:#fff8dc; color:#624b16; font-size:13px; line-height:1.6; }
 .formSuccess { padding:30px; border:1px solid #cfe3d0; border-radius:6px 24px 6px 24px; background:#edf7ef; color:var(--pine); text-align:center; }
 .formSuccess h3 { margin:0 0 10px; font:700 26px/1.2 Georgia,serif; }
 .formSuccess p { margin:0; color:#476452; line-height:1.6; }

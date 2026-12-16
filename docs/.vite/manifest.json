@@ -17,8 +17,8 @@
       "_record-BdkTR7AP.js"
     ]
   },
-  "_app-rsc-cache-busting-DHC1A0_M.js": {
-    "file": "_next/static/chunks/app-rsc-cache-busting-DHC1A0_M.js",
+  "_app-rsc-cache-busting-BgnJo93L.js": {
+    "file": "_next/static/chunks/app-rsc-cache-busting-BgnJo93L.js",
     "name": "app-rsc-cache-busting",
     "imports": [
       "_rolldown-runtime-R9bKdBD2.js",
@@ -125,7 +125,7 @@
     ]
   },
   "app/new-year/registration-form.tsx": {
-    "file": "_next/static/chunks/registration-form-Dkfr_n5t.js",
+    "file": "_next/static/chunks/registration-form-DQhhADgw.js",
     "name": "registration-form",
     "src": "app/new-year/registration-form.tsx",
     "isDynamicEntry": true,
@@ -134,7 +134,7 @@
       "_framework-DnsiIshy.js"
     ],
     "css": [
-      "_next/static/css/registration-form.2bC9S_3H.css"
+      "_next/static/css/registration-form.DCaBJP_n.css"
     ]
   },
   "app/onam/page.tsx": {
@@ -164,7 +164,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js": {
-    "file": "_next/static/chunks/hybrid-client-route-owner-DL_74dSV.js",
+    "file": "_next/static/chunks/hybrid-client-route-owner-BNe4FHY7.js",
     "name": "hybrid-client-route-owner",
     "src": "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
     "isDynamicEntry": true,
@@ -175,7 +175,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-CFJf7mns.js",
+    "file": "_next/static/chunks/layout-segment-context-44V8dLI8.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -187,7 +187,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/link.js": {
-    "file": "_next/static/chunks/link-J09a9kKN.js",
+    "file": "_next/static/chunks/link-C3pvFGUf.js",
     "name": "link",
     "src": "node_modules/vinext/dist/shims/link.js",
     "isDynamicEntry": true,
@@ -204,13 +204,13 @@
       "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
       "virtual:vinext-app-browser-entry",
       "_app-elements-BQRHUKW8.js",
-      "_app-rsc-cache-busting-DHC1A0_M.js",
+      "_app-rsc-cache-busting-BgnJo93L.js",
       "_app-rsc-render-mode-DPLEIRbv.js",
       "_headers-Dyg6ASkZ.js"
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-_mPiMZwp.js",
+    "file": "_next/static/chunks/index-jZMF14Vl.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -218,7 +218,7 @@
       "_rolldown-runtime-R9bKdBD2.js",
       "_framework-DnsiIshy.js",
       "_app-elements-BQRHUKW8.js",
-      "_app-rsc-cache-busting-DHC1A0_M.js",
+      "_app-rsc-cache-busting-BgnJo93L.js",
       "_headers-Dyg6ASkZ.js",
       "_navigation-errors-CnbDs8vZ.js",
       "_hash-D0ldriCF.js",
