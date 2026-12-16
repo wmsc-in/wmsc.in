@@ -70,8 +70,10 @@ export default function NewYearPage() {
           <p>Complete the details below and submit your 50% advance payment information. Registrations are confirmed by the WMSC organising team after payment verification.</p>
         </div>
         <figure className={styles.paymentQr}>
-          <Image src="/wmsc-new-year-gpay-qr.jpg" alt="UPI payment QR code for New Year registration" width={740} height={1028} unoptimized />
-          <figcaption>Scan to pay with any UPI app</figcaption>
+          <a href="upi://pay?pa=mithunmohans-1@okicici&amp;pn=Mithun%20Mohan&amp;cu=INR" aria-label="Open UPI app to pay Mithun Mohan">
+            <Image src="/wmsc-new-year-gpay-qr.jpg" alt="UPI payment QR code for New Year registration" width={740} height={1028} unoptimized />
+          </a>
+          <figcaption>Click to pay with any UPI app</figcaption>
         </figure>
         <RegistrationForm />
       </section>
