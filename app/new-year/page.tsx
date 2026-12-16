@@ -69,6 +69,10 @@ export default function NewYearPage() {
           <h2 id="registration-title">Register your family</h2>
           <p>Complete the details below and submit your 50% advance payment information. Registrations are confirmed by the WMSC organising team after payment verification.</p>
         </div>
+        <figure className={styles.paymentQr}>
+          <Image src="/wmsc-new-year-gpay-qr.jpg" alt="UPI payment QR code for New Year registration" width={740} height={1028} unoptimized />
+          <figcaption>Scan to pay with any UPI app</figcaption>
+        </figure>
         <RegistrationForm />
       </section>
       <footer className={styles.footer}><span>WMSC</span><p>Kerala in our hearts, Whitefield at our doorstep.</p><Link href="/">Whitefield Malayali Social Club</Link></footer>
