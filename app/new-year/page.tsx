@@ -4,7 +4,7 @@ import RegistrationForm from "./registration-form";
 import PaymentQr from "./payment-qr";
 import CopyUpiButton from "./copy-upi-button";
 
-const agenda = [
+const dayOneAgenda = [
   ["10:30 am", "Resort check-in"],
   ["11:00 am – 1:00 pm", "Indoor and outdoor games"],
   ["1:00 – 3:00 pm", "Lunch"],
@@ -13,6 +13,12 @@ const agenda = [
   ["5:30 – 6:30 pm", "Swimming"],
   ["7:00 – 9:00 pm", "Cultural programmes and dinner"],
   ["9:00 pm – midnight", "Bonfire and party"],
+];
+
+const dayTwoAgenda = [
+  ["9:00 – 10:00 am", "Breakfast"],
+  ["10:00 – 11:30 am", "Games"],
+  ["12:00 pm", "Checkout"],
 ];
 
 export const metadata = {
@@ -45,10 +51,13 @@ export default function NewYearPage() {
 
       <section className={styles.content}>
         <div className={styles.program}>
-          <p className={styles.eyebrow}>A full day of festive fun</p>
+          <p className={styles.eyebrow}>Two days of festive fun</p>
           <h2>Good times,<br /><em>all together.</em></h2>
           <p className={styles.sectionIntro}>Delicious food, music, games, adventures and a night of celebration with friends and family.</p>
-          <ol className={styles.agenda}>{agenda.map(([time, activity]) => <li key={time}><time>{time}</time><span>{activity}</span></li>)}</ol>
+          <h3 className={styles.agendaDay}>Day 1</h3>
+          <ol className={styles.agenda}>{dayOneAgenda.map(([time, activity]) => <li key={time}><time>{time}</time><span>{activity}</span></li>)}</ol>
+          <h3 className={styles.agendaDay}>Day 2</h3>
+          <ol className={styles.agenda}>{dayTwoAgenda.map(([time, activity]) => <li key={time}><time>{time}</time><span>{activity}</span></li>)}</ol>
         </div>
 
         <aside className={styles.card} id="booking">
